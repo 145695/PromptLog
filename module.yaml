@@ -1,0 +1,35 @@
+product: jvm/app
+
+dependencies:
+  - $ktor.server.config.yaml
+  - $ktor.server.core
+  - $ktor.server.netty
+  - $ktor.server.statusPages
+  - $ktor.server.contentNegotiation
+  - $ktor.serialization.kotlinx.json
+  - $kotlin.serialization.json
+  - $libs.logback.classic
+
+  # Ktor client for calling Gemini
+  - $ktor.client.core
+  - $ktor.client.cio
+  - $ktor.client.contentNegotiation
+
+  # Exposed 1.6.1 (v1 packages)
+  - org.jetbrains.exposed:exposed-core:1.6.1
+  - org.jetbrains.exposed:exposed-jdbc:1.6.1
+  - org.jetbrains.exposed:exposed-kotlin-datetime:1.6.1
+
+  # MySQL driver + connection pool
+  - com.mysql:mysql-connector-j:26.10.0
+  - com.zaxxer:HikariCP:7.1.0
+
+test-dependencies:
+  - $ktor.server.testHost
+
+settings:
+  ktor: enabled
+  kotlin:
+    serialization: enabled
+  jvm:
+    release: 21

@@ -1,0 +1,12 @@
+ktor:
+  deployment:
+    port: 8080
+
+database:
+  jdbcUrl: "${?DATABASE_URL}"
+  user: "${?DATABASE_USER}"
+  password: "${?DATABASE_PASSWORD}"
+
+llm:
+  apiKey: "${?GEMINI_API_KEY}"
+  model: "${?GEMINI_MODEL}"

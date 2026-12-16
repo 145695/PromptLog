@@ -1,0 +1,9 @@
+build/
+.kotlin/
+.amper/
+out/
+.idea/
+*.iml
+.env
+.env.local
+*.log
